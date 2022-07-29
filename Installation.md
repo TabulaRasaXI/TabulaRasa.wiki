@@ -1,9 +1,11 @@
 https://drive.google.com/drive/u/4/folders/1GPHAo2FcDJYdjh9UFJeB42FcUni2UDT7
 ****
+# Installation instructions
 * Download installer.exe, and data.pak. 
 * Run installer.exe, install in whatever directory you prefer. 
 * Configs should be set already, run Windower/Ashita and play! 
 
+****
 If you already have a retail updated game client and windowers/ashita installed. You can connect to the game server at game.tabularasaxi.com
 ****
 
