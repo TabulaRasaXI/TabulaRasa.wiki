@@ -9,7 +9,7 @@ https://drive.google.com/drive/u/4/folders/1GPHAo2FcDJYdjh9UFJeB42FcUni2UDT7
 # Installation update 7/20/2022
 Additional steps are required to properly install XI for Tabula Rasa until an installer update can be patched in.
 
-#### After performing the initial install steps and logging into the game for the first time, you will likely see this screen: 
+### After performing the initial install steps and logging into the game for the first time, you will likely see this screen: 
 <img src="https://user-images.githubusercontent.com/14808841/182954951-b095c951-8ba4-4ad7-ba1e-cf525a53d2f9.png" alt="Install error" width="750" height="450"/>
 
 ### In order to fix this we need to delete a file in one our directories and run a file repair. Follow the steps below to complete the installation and login to Tabula Rasa!
