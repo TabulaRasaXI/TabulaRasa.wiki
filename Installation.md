@@ -1,4 +1,4 @@
-https://drive.google.com/drive/u/4/folders/1GPHAo2FcDJYdjh9UFJeB42FcUni2UDT7
+https://drive.google.com/file/d/1e9lRz2iQoddvwyshOQpvrqgZHCPoqvcG/view?usp=sharing
 ****
 # Installation instructions
 * Download installer.exe, and data.pak. 
